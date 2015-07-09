@@ -15,6 +15,7 @@ This plugin features the following:
 - Freeze
 - Maintenance
 - Staff Applications
+
 and there is a lot more to come!
 
 ##Contents##
