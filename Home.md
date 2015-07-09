@@ -19,4 +19,5 @@ and there is a lot more to come!
 
 ##Contents##
 [[Staff Chat](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Chat)] - Allows staff to chat privately!
+
 [[Silent Join](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Silent-Join)] - Join quietly like a ninja!
