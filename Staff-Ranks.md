@@ -11,6 +11,6 @@ This will come with most chat supportive commands. The plugin will check these p
 If the plugin fails to link with any of these, the prefix will be set to none.
 
 ##Staff Rank Supporting Features##
-[Staff Chat](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Chat)
+[[Staff Chat](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Chat)]
 
 [Staff Join]
