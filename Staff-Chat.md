@@ -3,7 +3,9 @@ Staff Chat is a very simple feature to the plugin which allows you to join and l
 
 ##Commands##
 Command: /sc or /staffchat
+
 Usage: /sc
+
 Description: Enables/Disables the Staff Chat
 
 ##Permissions##
