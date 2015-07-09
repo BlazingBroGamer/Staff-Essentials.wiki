@@ -1,4 +1,4 @@
-###Staff Chat###
+#Staff Chat#
 Staff Chat is a very simple feature to the plugin which allows you to join and leave a private chat which is shown only to those who have the permissions to view it.
 
 ##Commands##
