@@ -1,0 +1,21 @@
+#Welcome to the Staff Essentials Wiki Page!#
+##Staff Essentials##
+Staff Essentials is a bukkit plugin featured on both the [Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/staff-essentials/) and [Spigot](https://www.spigotmc.org/resources/staff-essentials.6531/).
+
+##Features##
+This plugin features the following:
+- Staff Chat
+- Silent Join
+- Staff Ranks
+- Staff Online
+- Clear Chat
+- Command Logs
+- Report
+- Staff Alert
+- Freeze
+- Maintenance
+- Staff Applications
+and there is a lot more to come!
+
+##Contents##
+
