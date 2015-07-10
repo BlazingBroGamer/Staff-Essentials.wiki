@@ -1,4 +1,3 @@
-![StaffEssentials](http://images.cooltext.com/4319613.png)
 #Welcome to the Staff Essentials Wiki!#
 ##Staff Essentials##
 Staff Essentials is a bukkit plugin featured on both the [Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/staff-essentials/) and [Spigot](https://www.spigotmc.org/resources/staff-essentials.6531/).
