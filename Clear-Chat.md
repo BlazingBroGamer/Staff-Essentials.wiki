@@ -5,7 +5,9 @@ This plugin allows you to clear player's chat, and the chat of everyone on the s
 Command: /cc or /clearchat
 
 Usage: 
+
 /cc
+
 /cc <Player>
 
 Description: 
