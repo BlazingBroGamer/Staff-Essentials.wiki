@@ -35,4 +35,8 @@ and there is a lot more to come!
 
 [[Staff Alert](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Alert)] - Alert staff online!
 
-[[Freeze/Unfreeze](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Freeze)]
+[[Freeze/Unfreeze](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Freeze)] - Freeze or Unfreeze players online!
+
+[[Maintenance](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Maintenance)] - Enable/Disable maintenance mode!
+
+[[Staff Application](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Applications)] - Let players apply for staff in game!
