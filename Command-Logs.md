@@ -5,12 +5,12 @@ This feature will log every command a staff uses.
 Main Command: /sl or /stafflog
 
 Usage:
-- /sl <Player>
-- /sl clear <Player>
+- /sl [Player]
+- /sl clear [Player]
 
 Description:
-/sl <Player>: Gets the commands that the player runs
-/sl clear <Player>: Clears that player's command log
+/sl [Player: Gets the commands that the player runs
+/sl clear [Player]: Clears that player's command log
 
 ##Permissions##
 Permission: StaffEssentials.StaffLog (Not case sensitive!)
