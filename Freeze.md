@@ -8,8 +8,8 @@ Usage:
 - /fr
 - /fr [Player]
 
-Description:
-/fr: Freeze every player on the server
+Description:  
+/fr: Freeze every player on the server  
 /fr [Player]: Freeze that player
 
 ##Freeze Permissions##
@@ -34,8 +34,8 @@ Usage:
 - /uf
 - /uf [Player]
 
-Description:
-/uf: Freeze every player on the server
+Description:  
+/uf: Freeze every player on the server  
 /uf [Player]: Freeze that player
 
 ##Unfreeze Permissions##
