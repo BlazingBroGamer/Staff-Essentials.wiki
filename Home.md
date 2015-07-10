@@ -30,3 +30,5 @@ and there is a lot more to come!
 [[Clear Chat](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Clear-Chat)] - Clear people's chat!
 
 [[Command Logs](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Command-Logs)] - Log commands that staff use!
+
+[[Report](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Reports)] - Report players!
