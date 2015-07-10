@@ -29,6 +29,7 @@ There are a lot of features to edit for the reports, including:
 - Show on join option
 - Report Message on join
 - Amount of reports per page
+
 and there are more to come!
 
     # The format you want the reports to be shown in
