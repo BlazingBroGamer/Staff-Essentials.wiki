@@ -6,11 +6,11 @@ Command: /freeze or /fr
 
 Usage:
 - /fr
-- /fr <Player>
+- /fr [Player]
 
 Description:
 /fr: Freeze every player on the server
-/fr <Player>: Freeze that player
+/fr [Player]: Freeze that player
 
 ##Freeze Permissions##
 Permission to use command: StaffEssentials.Freeze (Not case sensitive!)
@@ -32,11 +32,11 @@ Command: /unfreeze or /uf
 
 Usage:
 - /uf
-- /uf <Player>
+- /uf [Player]
 
 Description:
 /uf: Freeze every player on the server
-/uf <Player>: Freeze that player
+/uf [Player]: Freeze that player
 
 ##Unfreeze Permissions##
 Permission to use command: StaffEssentials.Unfreeze (Not case sensitive!)
