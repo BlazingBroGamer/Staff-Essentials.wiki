@@ -26,3 +26,4 @@ and there is a lot more to come!
 [[Staff Online](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Online)] - List the staff members online!
 
 [[Staff Ranks](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Ranks)] - Get prefixes from other plugins!
+[[Clear Chat](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Clear-Chat)] - Clear people's chat!
