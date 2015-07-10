@@ -19,8 +19,8 @@ The permission to be able to come on the server on maintenance mode:
 ##Extra##
 There are options to kick players when maintenance mode turns on, and the message when the server is on maintenance mode. These can be edited here:
 
-    # If you turn this on, it will kick all players without permission when maintenance mode
-    # is turned on
+    # If you turn this on, it will kick all players without permission when
+    # maintenance mode is turned on
     KickPlayers: true
 
     # Message to send if the server is on maintenance
