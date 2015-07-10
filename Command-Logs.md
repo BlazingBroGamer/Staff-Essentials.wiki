@@ -1,5 +1,5 @@
 #Command Logs#
-This feature will log every command a staff uses.
+This feature will log every command a staff or player uses.
 
 ##Commands##
 Main Command: /sl or /stafflog
