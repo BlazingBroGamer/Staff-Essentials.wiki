@@ -1,4 +1,4 @@
-#Welcome to the Staff Essentials Wiki Page!#
+#Welcome to the Staff Essentials Wiki!#
 ##Staff Essentials##
 Staff Essentials is a bukkit plugin featured on both the [Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/staff-essentials/) and [Spigot](https://www.spigotmc.org/resources/staff-essentials.6531/).
 
@@ -22,3 +22,7 @@ and there is a lot more to come!
 [[Staff Chat](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Chat)] - Allows staff to chat privately!
 
 [[Silent Join](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Silent-Join)] - Join quietly like a ninja!
+
+[[Staff Online](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Online)] - List the staff members online!
+
+[[Staff Ranks](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Ranks)] - Get prefixes from other plugins!
