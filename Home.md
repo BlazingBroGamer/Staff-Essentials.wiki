@@ -34,3 +34,5 @@ and there is a lot more to come!
 [[Report](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Reports)] - Report players!
 
 [[Staff Alert](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Alert)] - Alert staff online!
+
+[[Freeze/Unfreeze](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Freeze)]
