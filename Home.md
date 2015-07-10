@@ -40,3 +40,6 @@ and there is a lot more to come!
 [[Maintenance](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Maintenance)] - Enable/Disable maintenance mode!
 
 [[Staff Application](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Applications)] - Let players apply for staff in game!
+
+##Update Guide##
+Click here for the [Full Update Guide](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Update-Guide)!
