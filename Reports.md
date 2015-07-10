@@ -4,7 +4,7 @@ Reports are one of the most useful features of this plugin. It allows players to
 ##Report Command##
 Command: /report
 
-Usage: /report <Player> <Reason>
+Usage: /report [Player] [Reason]
 
 Description: Report a player with that reason
 
@@ -14,13 +14,13 @@ Main Command: /sr or /staffreport
 
 Usage:
 - /sr list
-- /sr list <Page>
-- /sr close <Player> <ID> 
+- /sr list [Page]
+- /sr close [Player] [ID] 
 
 Description:
 /sr list: Get the list of reports
-/sr list <Page>: Get the list of reports on that page
-/sr close <Player> <ID>: Delete the report with the id of the player
+/sr list [Page]: Get the list of reports on that page
+/sr close [Player] [ID]: Delete the report with the id of the player
 
 ##Extra##
 There are a lot of features to edit for the reports, including:
