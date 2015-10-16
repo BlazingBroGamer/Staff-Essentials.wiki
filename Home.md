@@ -44,5 +44,9 @@ and there is a lot more to come!
 
 [[Warnings](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Warnings)] - Warn players in game!
 
+##Configuration##
+[[Configuration](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Configuration)]
+
+
 ##Update Guide##
 Click here for the [Full Update Guide](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Update-Guide)!
