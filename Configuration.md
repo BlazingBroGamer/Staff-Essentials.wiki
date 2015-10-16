@@ -1,4 +1,4 @@
-# The prefix for the whole plugin
+    # The prefix for the whole plugin
 Prefix: '&0[&cStaffEssentials&0]&f'
 
 # ---------- [Clear Chat] ----------
