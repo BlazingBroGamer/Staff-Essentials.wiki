@@ -171,6 +171,12 @@
     # Amount of time for a warning amount to be removed from a player (in seconds)
     WarningRemoveTime: 50
 
+    # ---------- [StaffVanish] ----------
+    # This configuration section is for StaffVanish
+
+    # The message to send when a staff goes onto vanish
+    LeaveMessage: '&e%player% left'
+
     # ---------- [MySQL] ----------
     # This configuration section is for MySQL Users
     # What these will send data of:
