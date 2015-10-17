@@ -16,6 +16,7 @@ This plugin features the following:
 - Maintenance
 - Staff Applications
 - Warnings
+- Staff Vanish
 
 and there is a lot more to come!
 
@@ -43,6 +44,8 @@ and there is a lot more to come!
 [[Staff Application](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Applications)] - Let players apply for staff in game!
 
 [[Warnings](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Warnings)] - Warn players in game!
+
+[[Staff Vanish](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Vanish)] - Make admins invisible to check people are playing correctly!
 
 ##Configuration##
 [[Configuration](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Configuration)]
