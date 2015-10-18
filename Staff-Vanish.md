@@ -9,7 +9,7 @@ Usage: /sv
 Description: Enables/Disables Staff Vanish
 
 # Permissions
-CommandPermission: staffessentials.staffchat
+CommandPermission: staffessentials.staffvanish
 
 # Extra
 You can configure what leave message will be sent to everyone once the admin goes invisible
