@@ -11,6 +11,9 @@
     # Variables
     # %player% - The player who cleard the chat
     ClearedMessage: '&bChat has been &acleared &b by: &c%player%'
+
+    # If you do not want this, then set this to false
+    ClearChatEnabled: true
     
     # ---------- [Staff Logs] ----------
     # This configuration section is for Staff Logs
@@ -55,6 +58,9 @@
     # Put amount of reports per page when you do /report list
     ReportsPerPage: 4
 
+    # If you do not want this, then set this to false
+    ReportEnabled: true
+
     # ---------- [Staff Chat] ----------
     # This configuration section is for Staff Chat
 
@@ -68,6 +74,9 @@
     # The permission to view the chat message
     ViewPermission: staffchat.view
 
+    # If you do not want this, then set this to false
+    StaffChatEnabled: true
+
     # ---------- [Staff Join] ----------
     # This configuration section is for Staff Join
 
@@ -76,6 +85,9 @@
 
     # Permission for the player's name to be broadcasted
     JoinPermission: staffessentials.joinmessage
+
+    # If you do not want this, then set this to false
+    StaffJoinEnabled: true
 
     # ---------- [Staff List] ----------
     # This configuration section is for Staff List
@@ -115,6 +127,9 @@
     # %player% - Name of Sender
     ActionBarFormat: '&0[&bStaffAlert&0]&f %message%'
 
+    # If you do not want this, then set this to false
+    StaffAlertEnabled: true
+
     # ---------- [Staff Freeze] ----------
     # This configuration section is for Staff Freeze
 
@@ -127,6 +142,9 @@
     # Message to send when unfrozen
     UnfrozenMessage: '&bThe ice has melted!'
 
+    # If you do not want this, then set this to false
+    FreezeEnabled: true
+
     # ---------- [Maintenance] ----------
     # This configuration section is for Maintenance
 
@@ -138,6 +156,9 @@
 
     # Message to send if the server is on maintenance
     MaintenanceMessage: '&bThis server is undergoing maintenance!'
+
+    # If you do not want this, then set this to false
+    MaintenanceModeEnabled: true
 
     # ---------- [Warnings] ----------
     # This configuration section is for Warnings
@@ -171,11 +192,23 @@
     # Amount of time for a warning amount to be removed from a player (in seconds)
     WarningRemoveTime: 50
 
+    # If you do not want this, then set this to false
+    WarnEnabled: true
+
     # ---------- [StaffVanish] ----------
     # This configuration section is for StaffVanish
 
     # The message to send when a staff goes onto vanish
     LeaveMessage: '&e%player% left'
+
+    # If you do not want this, then set this to false
+    StaffVanishEnabled
+
+    # Join message to send when a staff unvanishes
+    JoinMessage: '&e%player% joined'
+
+    # If you do not want this, then set this to false
+    StaffVanishEnabled: true
 
     # ---------- [MySQL] ----------
     # This configuration section is for MySQL Users
