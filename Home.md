@@ -17,6 +17,7 @@ This plugin features the following:
 - Staff Applications
 - Warnings
 - Staff Vanish
+- Bans/Mutes
 
 and there is a lot more to come!
 
@@ -46,6 +47,8 @@ and there is a lot more to come!
 [[Warnings](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Warnings)] - Warn players in game!
 
 [[Staff Vanish](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Vanish)] - Make admins invisible to check people are playing correctly!
+
+[[Bans/Mutes](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Bans-Mutes)] - Ban and mute players in game!
 
 ##Configuration##
 [[Configuration](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Configuration)]
