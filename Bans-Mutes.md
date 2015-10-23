@@ -1,4 +1,4 @@
-# Mutes/Bans
+# Bans/Mutes
 This is a quite self explanatory feature. Huge plugins such as Essentials has this pre-installed.
 
 # Commands and Perms
