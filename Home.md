@@ -18,6 +18,7 @@ This plugin features the following:
 - Warnings
 - Staff Vanish
 - Bans/Mutes
+- InventoryCheck
 
 and there is a lot more to come!
 
@@ -49,6 +50,8 @@ and there is a lot more to come!
 [[Staff Vanish](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Staff-Vanish)] - Make admins invisible to check people are playing correctly!
 
 [[Bans/Mutes](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Bans-Mutes)] - Ban and mute players in game!
+
+[[InventoryCheck](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/InventoryCheck)] - Check other players inventory in game!
 
 ##Configuration##
 [[Configuration](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Configuration)]
