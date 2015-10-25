@@ -51,7 +51,7 @@ and there is a lot more to come!
 
 [[Bans/Mutes](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Bans-Mutes)] - Ban and mute players in game!
 
-[[InventoryCheck](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/InventoryCheck)] - Check other players inventory in game!
+[[InventoryCheck](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Inventory-Check)] - Check other players inventory in game!
 
 ##Configuration##
 [[Configuration](https://github.com/BlazingBroGamer/Staff-Essentials/wiki/Configuration)]
