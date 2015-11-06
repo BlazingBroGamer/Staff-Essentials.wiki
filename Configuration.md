@@ -160,21 +160,17 @@
     # If you do not want this, then set this to false
     MaintenanceModeEnabled: true
 
+    # ---------- [Staff Applications] ----------
+    # This configuration section is for Staff Applications
+
+    # This is the maximum amount of times a player can apply
+    MaxApplyAmount: 5
+
+    # If you do not want this, then set this to false
+    StaffApplicationsEnabled: true
+
     # ---------- [Warnings] ----------
     # This configuration section is for Warnings
-
-    # Warnings
-    # Format:
-    # Rule Name:
-    #     Message: "Message Here"
-    #     WarnAmount: Amount of warnings the player gets
-    Warnings:
-        Rule1:
-            Message: "No XRay"
-            WarnAmount: 3
-        Rule2:
-            Message: "No Fly Hack"
-            WarnAmount: 2
 
     # Punishments
     # WarnAmount:
